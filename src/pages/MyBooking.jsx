@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { dummyBookingData } from "../assets/assets";
-import LOading from "../components/LOading";
+import LOading from "../components/LOading.jsx";
 import BlurCircle from "../components/BlurCircle";
 import timeFormat from "../lib/TimeFormate";
 import { dateFormat } from "../lib/dateFormate.js";

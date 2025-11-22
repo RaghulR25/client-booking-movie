@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import { dummyShowsData } from "../../assets/assets";
-import LOading from "../../components/LOading";
+
 import Title from "../../components/Admin/Title";
 import { CheckIcon, DeleteIcon, StarIcon } from "lucide-react";
 import { kConverter } from "../../lib/kConverter";
